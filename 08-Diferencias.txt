@@ -1,0 +1,79 @@
+# DOCUMENTO 08
+
+DIFERENCIAIS
+
+--------------------------------------------------
+
+OBJETIVO
+
+Demonstrar rapidamente porque o buffet é a melhor escolha.
+
+Não utilizar textos longos.
+
+Cada diferencial deve ser compreendido em poucos segundos.
+
+--------------------------------------------------
+
+LAYOUT
+
+Cards Premium.
+
+Ícones modernos.
+
+Muito espaço em branco.
+
+Hover elegante.
+
+--------------------------------------------------
+
+EXEMPLOS
+
+Equipe especializada
+
+Ingredientes selecionados
+
+Decoração personalizada
+
+Atendimento humanizado
+
+Pontualidade
+
+Qualidade comprovada
+
+Experiência em grandes eventos
+
+Atendimento em toda a região
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Hover
+
+Glow dourado
+
+Scale
+
+Shadow
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Fade
+
+Slide
+
+Scale
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Completa.
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante deverá sentir segurança antes mesmo de solicitar orçamento.

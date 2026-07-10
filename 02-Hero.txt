@@ -1,0 +1,259 @@
+# DOCUMENTO 02
+
+HERO
+
+--------------------------------------------------
+
+OBJETIVO
+
+O Hero deve causar impacto imediato.
+
+Nos primeiros 5 segundos o visitante deve entender:
+
+• O buffet é profissional.
+• Os eventos são sofisticados.
+• A empresa transmite confiança.
+• Existe facilidade para solicitar um orçamento.
+
+O Hero deve despertar emoção sem exageros.
+
+--------------------------------------------------
+
+ESTRUTURA
+
+O Hero ocupará 100% da primeira tela.
+
+Toda a largura.
+
+Toda a altura.
+
+O conteúdo ficará centralizado.
+
+A Navbar ficará sobreposta ao Hero.
+
+--------------------------------------------------
+
+FUNDO
+
+O fundo será composto por uma animação HTML Canvas em loop.
+
+Essa animação será criada posteriormente no Meta AI.
+
+Ela deverá transmitir:
+
+• elegância
+• celebração
+• sofisticação
+• iluminação suave
+• movimento delicado
+
+Não utilizar partículas de tecnologia.
+
+O fundo deverá possuir:
+
+• bokeh dourado
+• partículas leves
+• brilhos suaves
+• luz ambiente
+• profundidade
+
+A animação nunca poderá competir com o texto.
+
+Ela deve apenas enriquecer o ambiente.
+
+--------------------------------------------------
+
+OVERLAY
+
+Aplicar um overlay escuro translúcido sobre o Canvas.
+
+Objetivo:
+
+melhorar a leitura do conteúdo.
+
+--------------------------------------------------
+
+LOGO
+
+Centralizado.
+
+Alta resolução.
+
+Pequena animação de entrada.
+
+--------------------------------------------------
+
+TÍTULO
+
+Título grande.
+
+Poucas palavras.
+
+Exemplo:
+
+Transformando celebrações em momentos inesquecíveis.
+
+Não utilizar textos longos.
+
+--------------------------------------------------
+
+SUBTÍTULO
+
+Uma frase curta explicando:
+
+• buffet
+• decoração
+• organização
+• eventos completos
+
+Máximo:
+
+duas linhas.
+
+--------------------------------------------------
+
+BOTÕES
+
+Botão Primário
+
+Solicitar Orçamento
+
+Ao clicar:
+
+abrir o assistente "Monte seu Evento".
+
+--------------------------------------------------
+
+Botão Secundário
+
+Falar no WhatsApp
+
+Ao clicar:
+
+abrir conversa imediatamente.
+
+Sem necessidade de preencher formulário.
+
+--------------------------------------------------
+
+VÍDEO
+
+Logo abaixo dos botões.
+
+Adicionar um bloco elegante para vídeo institucional.
+
+Não iniciar automaticamente.
+
+Mostrar botão Play.
+
+Ao clicar:
+
+abrir modal.
+
+O vídeo será narrado posteriormente.
+
+--------------------------------------------------
+
+SCROLL INDICATOR
+
+Na parte inferior.
+
+Pequena animação indicando que existe conteúdo abaixo.
+
+Muito discreta.
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Todos os elementos deverão entrar em sequência.
+
+Canvas
+
+↓
+
+Logo
+
+↓
+
+Título
+
+↓
+
+Subtítulo
+
+↓
+
+Botões
+
+↓
+
+Vídeo
+
+↓
+
+Indicador de Scroll
+
+Utilizar Framer Motion.
+
+Movimentos suaves.
+
+Sem exageros.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Android
+
+iPhone
+
+No mobile reorganizar os elementos mantendo excelente leitura.
+
+--------------------------------------------------
+
+ACESSIBILIDADE
+
+Todos os botões deverão possuir:
+
+aria-label
+
+focus
+
+contraste adequado
+
+navegação por teclado
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Canvas separado em componente.
+
+Lazy Loading no vídeo.
+
+Nada deve bloquear o carregamento da página.
+
+--------------------------------------------------
+
+RESULTADO ESPERADO
+
+O Hero deve transmitir:
+
+Elegância
+
+Confiança
+
+Qualidade
+
+Sofisticação
+
+Organização
+
+O visitante deve sentir vontade de continuar navegando ou solicitar um orçamento imediatamente.

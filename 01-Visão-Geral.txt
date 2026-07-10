@@ -1,0 +1,58 @@
+Quero desenvolver um site premium para o R&S Buffet e Decorações.
+
+Este NÃO será um site institucional comum.
+
+O objetivo é criar uma experiência digital elegante, moderna e interativa que aumente a conversão de visitantes em clientes.
+
+Utilize como referência a identidade visual e o conteúdo do PDF fornecido, mas não copie seu layout.
+
+FUNCIONALIDADES OBRIGATÓRIAS
+
+• Hero moderno com animação de fundo em HTML Canvas (fornecerei posteriormente).
+• Campo para vídeo institucional narrado.
+• Botão "Monte seu Evento".
+• Botão "Falar no WhatsApp" disponível em todas as páginas.
+• Botão flutuante do WhatsApp.
+
+CONFIGURADOR "MONTE SEU EVENTO"
+
+Criar um assistente em múltiplas etapas (wizard), elegante e responsivo.
+
+Etapas:
+
+1. Tipo de evento.
+2. Quantidade de convidados.
+3. Serviços desejados.
+4. Data prevista (opcional).
+5. Cidade/local.
+6. Observações.
+
+NÃO exibir valores nem estimativas de preço.
+
+Ao concluir, gerar automaticamente uma mensagem estruturada para o WhatsApp contendo todas as escolhas do cliente.
+
+O usuário poderá enviar a mensagem mesmo sem preencher todos os campos.
+
+Também deve existir a opção de abrir o WhatsApp diretamente, sem utilizar o configurador.
+
+OUTRAS SEÇÕES
+
+• Sobre o Buffet.
+• Serviços.
+• Galeria premium.
+• Cardápio em cards interativos (não PDF).
+• Diferenciais.
+• Processo de atendimento.
+• Depoimentos.
+• FAQ.
+• Contato.
+
+DESIGN
+
+Inspirado em Apple, Airbnb, Four Seasons e Ritz-Carlton.
+
+Visual sofisticado, moderno e responsivo.
+
+Utilizar Next.js 15, TypeScript, Tailwind CSS v4, Framer Motion e arquitetura componentizada.
+
+Priorizar performance, SEO, acessibilidade e código limpo.

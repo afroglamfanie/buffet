@@ -1,0 +1,87 @@
+# DOCUMENTO 14
+
+SEO
+
+--------------------------------------------------
+
+OBJETIVO
+
+Posicionar o site no Google.
+
+--------------------------------------------------
+
+IMPLEMENTAR
+
+Meta Tags
+
+Open Graph
+
+Twitter Cards
+
+Schema.org
+
+Local Business
+
+Breadcrumb
+
+Sitemap
+
+Robots
+
+Canonical
+
+--------------------------------------------------
+
+IMAGENS
+
+WebP
+
+Lazy Loading
+
+ALT
+
+Compressão
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Lighthouse
+
+95+
+
+--------------------------------------------------
+
+CORE WEB VITALS
+
+LCP
+
+INP
+
+CLS
+
+Todos otimizados.
+
+--------------------------------------------------
+
+SEO LOCAL
+
+Cidade
+
+Região
+
+Estado
+
+Google Maps
+
+--------------------------------------------------
+
+GOOGLE BUSINESS
+
+Preparado para integração.
+
+--------------------------------------------------
+
+RESULTADO
+
+Excelente desempenho no Google.

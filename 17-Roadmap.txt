@@ -1,0 +1,75 @@
+# DOCUMENTO 17
+
+EVOLUÇÕES
+
+Painel Administrativo
+
+CRM
+
+Agenda
+
+Google Calendar
+
+Área do Cliente
+
+Área Financeira
+
+Pagamento Online
+
+PIX
+
+Cartão
+
+Assinatura Digital
+
+Painel dos Funcionários
+
+Aplicativo Mobile
+
+Notificações
+
+Integração WhatsApp Business API
+
+Integração Meta
+
+Dashboard
+
+Estatísticas
+
+Google Analytics 4
+
+Microsoft Clarity
+
+Facebook Pixel
+
+Chat Inteligente
+
+IA para atendimento
+
+Disponibilidade de Datas
+
+Controle de Eventos
+
+Envio Automático de Emails
+
+Sistema de Avaliações
+
+Programa de Indicações
+
+Área de Downloads
+
+Contrato Digital
+
+Upload de Arquivos
+
+Lista de Convidados
+
+Mesa Interativa
+
+QR Code para Convites
+
+Sistema de Check-in no Evento
+
+Painel de Produção
+
+Backup Automático

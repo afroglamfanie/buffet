@@ -1,0 +1,103 @@
+@import "tailwindcss";
+@import "tailwindcss/utilities";
+
+@plugin "tailwindcss-animate";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  
+  --color-gold-50: #fbf8f1;
+  --color-gold-100: #f5eedc;
+  --color-gold-200: #ead9b1;
+  --color-gold-300: #dbc07e;
+  --color-gold-400: #cfa353;
+  --color-gold-500: #c58b38;
+  --color-gold-600: #b5712e;
+  --color-gold-700: #975629;
+  --color-gold-800: #7b4528;
+  --color-gold-900: #643922;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+
+  --shadow-glass: 0 20px 70px rgba(11, 4, 30, 0.34);
+  --shadow-smooth: 0 22px 70px -26px rgba(0, 0, 0, 0.65);
+  --shadow-glow: 0 0 28px rgba(214, 181, 103, 0.36);
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+}
+
+:root {
+  --background: #10071f;
+  --foreground: #fff9ec;
+  --primary: #d6b567;
+  --primary-foreground: #160724;
+  --surface: #1b0d31;
+  --surface-muted: #26123f;
+  --border: rgba(214, 181, 103, 0.22);
+  --muted: #d8cde8;
+  --royal-purple: #2a0f46;
+  --deep-purple: #10071f;
+  --soft-gold: #f0d58a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #10071f;
+    --foreground: #fff9ec;
+    --primary: #d6b567;
+    --primary-foreground: #160724;
+  }
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(92, 43, 140, 0.42), transparent 34rem),
+    linear-gradient(135deg, #10071f 0%, #1b0d31 48%, #07030f 100%);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.glassmorphism {
+  background: rgba(27, 13, 49, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-glass);
+}
+
+@media (prefers-color-scheme: dark) {
+  .glassmorphism {
+    background: rgba(16, 7, 31, 0.76);
+    border: 1px solid var(--border);
+  }
+}
+
+.premium-section {
+  background:
+    linear-gradient(180deg, rgba(255, 249, 236, 0.03), transparent 42%),
+    var(--background);
+}
+
+.premium-section-alt {
+  background:
+    radial-gradient(circle at top right, rgba(214, 181, 103, 0.1), transparent 24rem),
+    linear-gradient(180deg, #160824 0%, #0d0619 100%);
+}
+
+.premium-card {
+  background: linear-gradient(145deg, rgba(38, 18, 63, 0.94), rgba(20, 8, 35, 0.96));
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-smooth);
+}

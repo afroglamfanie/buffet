@@ -1,0 +1,205 @@
+# DOCUMENTO 07
+
+CATÁLOGO / CARDÁPIO DIGITAL
+
+--------------------------------------------------
+
+OBJETIVO
+
+Substituir completamente a experiência de consultar um PDF.
+
+O visitante deverá navegar pelos serviços de forma intuitiva, visual e agradável.
+
+O catálogo deve transmitir organização, sofisticação e qualidade.
+
+--------------------------------------------------
+
+ESTRUTURA
+
+Criar um catálogo moderno baseado em Cards.
+
+Cada categoria será um Card Premium.
+
+Ao clicar.
+
+Abrir uma página/modal elegante.
+
+Nunca abrir PDF.
+
+--------------------------------------------------
+
+CATEGORIAS
+
+Exemplo
+
+Entradas
+
+Pratos Principais
+
+Massas
+
+Carnes
+
+Sobremesas
+
+Doces
+
+Salgados
+
+Bebidas
+
+Decoração
+
+Serviços Extras
+
+Cada categoria possuirá:
+
+Imagem
+
+Descrição
+
+Quantidade aproximada de opções
+
+--------------------------------------------------
+
+PÁGINA DA CATEGORIA
+
+Ao abrir.
+
+Mostrar:
+
+Imagem principal
+
+Título
+
+Descrição
+
+Itens disponíveis
+
+Fotos
+
+Observações
+
+--------------------------------------------------
+
+BUSCA
+
+Adicionar pesquisa instantânea.
+
+Enquanto o usuário digita.
+
+Filtrar automaticamente.
+
+--------------------------------------------------
+
+FILTROS
+
+Adicionar filtros por:
+
+Categoria
+
+Tipo de evento
+
+Vegetariano
+
+Infantil
+
+Corporativo
+
+Premium
+
+--------------------------------------------------
+
+FAVORITOS
+
+Permitir que o visitante marque itens favoritos.
+
+Esses favoritos serão enviados junto ao WhatsApp no futuro.
+
+--------------------------------------------------
+
+BOTÃO
+
+Adicionar ao Meu Evento
+
+Ao clicar.
+
+Adicionar ao resumo do assistente.
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Hover
+
+Scale
+
+Blur
+
+Glow
+
+Ripple
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Fade
+
+Slide
+
+Scale
+
+Blur
+
+Todas utilizando Framer Motion.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Android
+
+iPhone
+
+--------------------------------------------------
+
+SEO
+
+Cada categoria deverá possuir URL própria.
+
+Exemplo
+
+/cardapio/doces
+
+/cardapio/buffet
+
+/cardapio/decoracao
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Lazy Loading
+
+Compressão
+
+WebP
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante deverá passar vários minutos explorando o catálogo.
+
+Quanto mais navegar.
+
+Maior será sua confiança.
+
+Maior será a chance de solicitar um orçamento.

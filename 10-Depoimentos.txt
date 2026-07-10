@@ -1,0 +1,99 @@
+# DOCUMENTO 10
+
+DEPOIMENTOS
+
+--------------------------------------------------
+
+OBJETIVO
+
+Gerar confiança.
+
+Demonstrar satisfação dos clientes.
+
+Transmitir credibilidade.
+
+--------------------------------------------------
+
+LAYOUT
+
+Carrossel Premium.
+
+Cards grandes.
+
+Muito espaço.
+
+Foto do cliente.
+
+Nome.
+
+Tipo do evento.
+
+Data.
+
+Cidade.
+
+--------------------------------------------------
+
+TIPOS
+
+Texto
+
+Vídeo
+
+Áudio
+
+Imagem
+
+Todos devem ser suportados.
+
+--------------------------------------------------
+
+VÍDEO
+
+Mostrar botão Play.
+
+Abrir modal.
+
+--------------------------------------------------
+
+AVALIAÇÕES
+
+Adicionar estrelas.
+
+★★★★★
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Hover
+
+Scale
+
+Shadow
+
+Fade
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Fade
+
+Slide
+
+Blur
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Total.
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante deverá pensar:
+
+"Se tantas pessoas gostaram, posso confiar."

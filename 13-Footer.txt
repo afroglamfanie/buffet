@@ -1,0 +1,97 @@
+# DOCUMENTO 13
+
+FOOTER
+
+--------------------------------------------------
+
+OBJETIVO
+
+Finalizar a navegação transmitindo confiança.
+
+O rodapé não deverá parecer um simples bloco de links.
+
+--------------------------------------------------
+
+ESTRUTURA
+
+Logo
+
+Descrição
+
+Contato
+
+Redes sociais
+
+Mapa
+
+Horários
+
+Links rápidos
+
+--------------------------------------------------
+
+LINKS
+
+Início
+
+Sobre
+
+Eventos
+
+Galeria
+
+Cardápio
+
+Depoimentos
+
+FAQ
+
+Contato
+
+--------------------------------------------------
+
+REDES
+
+Instagram
+
+Facebook
+
+WhatsApp
+
+--------------------------------------------------
+
+NEWSLETTER
+
+Preparar estrutura.
+
+Não ativar inicialmente.
+
+--------------------------------------------------
+
+COPYRIGHT
+
+Atlas ZMZ Digital
+
+Todos os direitos reservados.
+
+Ano automático.
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Hover elegante.
+
+Ícones animados.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Completa.
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante encerra a navegação com sensação de profissionalismo.

@@ -1,0 +1,146 @@
+# DOCUMENTO 09
+
+JORNADA DO CLIENTE
+
+--------------------------------------------------
+
+OBJETIVO
+
+Explicar de forma extremamente simples como funciona a contratação.
+
+O visitante nunca deve ficar com dúvidas sobre o próximo passo.
+
+A seção deve transmitir organização, profissionalismo e segurança.
+
+O processo deve parecer simples e agradável.
+
+--------------------------------------------------
+
+LAYOUT
+
+Criar uma Timeline Premium.
+
+Desktop:
+
+Linha horizontal.
+
+Mobile:
+
+Linha vertical.
+
+Cada etapa deverá possuir:
+
+• Número
+• Ícone
+• Título
+• Pequena descrição
+
+Todas as etapas deverão possuir animações suaves.
+
+--------------------------------------------------
+
+ETAPA 01
+
+Solicitação
+
+Descrição
+
+Você entra em contato pelo WhatsApp ou utiliza o assistente "Monte seu Evento".
+
+--------------------------------------------------
+
+ETAPA 02
+
+Primeiro Atendimento
+
+Nossa equipe analisa todas as informações e entra em contato para entender melhor seu evento.
+
+--------------------------------------------------
+
+ETAPA 03
+
+Planejamento
+
+Definimos todos os detalhes:
+
+• Cardápio
+• Decoração
+• Estrutura
+• Horários
+• Necessidades especiais
+
+--------------------------------------------------
+
+ETAPA 04
+
+Confirmação
+
+Após aprovação, organizamos toda a produção do evento.
+
+--------------------------------------------------
+
+ETAPA 05
+
+Preparação
+
+Nossa equipe prepara tudo com antecedência.
+
+Montagem.
+
+Organização.
+
+Equipe.
+
+Logística.
+
+--------------------------------------------------
+
+ETAPA 06
+
+O Grande Dia
+
+Tudo acontece conforme planejado.
+
+Nosso objetivo é que você aproveite seu evento enquanto cuidamos de todos os detalhes.
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Cada etapa deve animar ao aparecer na tela.
+
+Hover elegante.
+
+Glow dourado discreto.
+
+Linha de progresso animada.
+
+--------------------------------------------------
+
+ÍCONES
+
+Utilizar Lucide React.
+
+Nunca utilizar imagens.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Android
+
+iPhone
+
+--------------------------------------------------
+
+RESULTADO
+
+Ao terminar esta seção.
+
+O visitante deverá sentir que existe um processo profissional por trás do buffet.

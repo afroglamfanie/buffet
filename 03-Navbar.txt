@@ -1,0 +1,161 @@
+# DOCUMENTO 03
+
+NAVBAR
+
+--------------------------------------------------
+
+OBJETIVO
+
+Criar uma navegação elegante, intuitiva e funcional, permitindo que o visitante encontre rapidamente as informações mais importantes e tenha acesso ao WhatsApp em qualquer momento.
+
+A Navbar deve transmitir sofisticação e organização desde o primeiro contato.
+
+--------------------------------------------------
+
+COMPORTAMENTO
+
+Ao abrir o site:
+
+• Navbar transparente.
+• Sobreposta ao Hero.
+• Fundo totalmente transparente.
+
+Ao iniciar o scroll:
+
+• Aplicar efeito Glassmorphism.
+• Fundo branco com leve transparência.
+• Blur suave.
+• Pequena sombra inferior.
+• Transição de aproximadamente 300ms.
+
+A Navbar deve permanecer fixa no topo durante toda a navegação.
+
+--------------------------------------------------
+
+LOGO
+
+Posicionado à esquerda.
+
+Ao clicar:
+
+Retornar ao topo da página.
+
+Adicionar uma animação discreta ao passar o mouse.
+
+--------------------------------------------------
+
+MENU
+
+Desktop:
+
+• Início
+• Sobre Nós
+• Eventos
+• Cardápios
+• Galeria
+• Como Funciona
+• Depoimentos
+• FAQ
+• Contato
+
+O item ativo deve ser destacado conforme a seção visível.
+
+O scroll entre seções deve ser suave.
+
+--------------------------------------------------
+
+BOTÃO PRINCIPAL
+
+Posicionado à direita.
+
+Texto:
+
+Solicitar Orçamento
+
+Cor de destaque seguindo a identidade visual do buffet.
+
+Ao clicar:
+
+Abrir o assistente "Monte seu Evento".
+
+--------------------------------------------------
+
+BOTÃO SECUNDÁRIO
+
+Ícone do WhatsApp.
+
+Ao clicar:
+
+Abrir diretamente a conversa no WhatsApp.
+
+Sem necessidade de preencher formulário.
+
+--------------------------------------------------
+
+MOBILE
+
+Menu em formato Drawer (lateral).
+
+Animação suave de abertura.
+
+Itens grandes para facilitar o toque.
+
+Na parte inferior do menu adicionar dois botões:
+
+• Solicitar Orçamento
+• WhatsApp
+
+--------------------------------------------------
+
+MICROINTERAÇÕES
+
+Hover suave em todos os itens.
+
+Pequena linha animada abaixo do item ativo.
+
+Logo com leve escala ao passar o mouse.
+
+Botões com efeito de profundidade.
+
+--------------------------------------------------
+
+ACESSIBILIDADE
+
+Todos os links devem possuir:
+
+• aria-label
+• foco visível
+• contraste adequado
+• navegação por teclado
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+Notebook
+Tablet
+Android
+iPhone
+
+Nenhum item deve quebrar o layout.
+
+--------------------------------------------------
+
+SEO
+
+Utilizar elementos semânticos.
+
+<nav>
+
+<ul>
+
+<li>
+
+Evitar JavaScript desnecessário para navegação simples.
+
+--------------------------------------------------
+
+OBJETIVO FINAL
+
+A navegação deve transmitir elegância e facilitar o acesso às principais informações e ao WhatsApp, incentivando o visitante a solicitar um orçamento em qualquer momento da navegação.

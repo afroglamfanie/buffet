@@ -1,0 +1,236 @@
+.gallerySection {
+  padding: 48px 16px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.deck {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 28px 80px rgba(12, 16, 32, 0.12);
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(18px);
+}
+
+.mediaButton {
+  border: none;
+  background: transparent;
+  width: 100%;
+  padding: 0;
+  cursor: pointer;
+}
+
+.mediaWrapper {
+  display: block;
+  position: relative;
+}
+
+.media {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  vertical-align: middle;
+}
+
+/* New responsive video/card helpers */
+.mediaAspect {
+  width: 100%;
+  position: relative;
+  padding-top: 56.25%; /* 16:9 default aspect for images/videos landscape */
+  overflow: hidden;
+}
+
+/* Portrait 9:16 aspect
+   Use this class for vertical videos: padding-top = (16/9)*100% = 177.78% */
+.portrait {
+  padding-top: 177.7778%;
+}
+
+.placeholder,
+.posterLayer {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+}
+
+.playOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.playButton {
+  pointer-events: auto;
+  width: 72px;
+  height: 72px;
+  border-radius: 9999px;
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255,255,255,0.08);
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+.playButton:hover {
+  transform: scale(1.06);
+}
+
+.playIcon {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.mediaCover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lightboxOverlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(10, 12, 18, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.lightboxContent {
+  position: relative;
+  width: min(1080px, 100%);
+  max-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightboxInner {
+  width: 100%;
+  max-height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightboxMedia {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 90vh;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 22px;
+}
+
+.navButton {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  padding: 16px 18px;
+  border-radius: 9999px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: background 180ms ease, transform 180ms ease;
+}
+
+.navButton:hover {
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-50%) scale(1.04);
+}
+
+.lightboxContent > .navButton:first-of-type {
+  left: -80px;
+}
+
+.lightboxContent > .navButton:last-of-type {
+  right: -80px;
+}
+
+.closeButton {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 42px;
+  height: 42px;
+  border: none;
+  background: rgba(0, 0, 0, 0.58);
+  color: white;
+  border-radius: 50%;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+@media (max-width: 1023px) {
+  .deck {
+    flex-direction: row;
+  }
+
+  .lightboxContent > .navButton:first-of-type {
+    left: -60px;
+  }
+
+  .lightboxContent > .navButton:last-of-type {
+    right: -60px;
+  }
+}
+
+@media (max-width: 767px) {
+  .deck {
+    flex-direction: column;
+  }
+
+  .column {
+    width: 100%;
+  }
+
+  .gallerySection {
+    padding: 24px 12px;
+  }
+
+  .lightboxOverlay {
+    padding: 12px;
+  }
+
+  .lightboxContent {
+    width: 100%;
+  }
+
+  .lightboxMedia {
+    max-height: calc(100vh - 120px);
+  }
+
+  .lightboxContent > .navButton:first-of-type,
+  .lightboxContent > .navButton:last-of-type {
+    display: none;
+  }
+}

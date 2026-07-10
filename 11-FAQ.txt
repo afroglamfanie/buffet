@@ -1,0 +1,61 @@
+# DOCUMENTO 11
+
+FAQ
+
+--------------------------------------------------
+
+OBJETIVO
+
+Eliminar dúvidas antes do contato.
+
+Reduzir perguntas repetitivas.
+
+Melhorar SEO.
+
+--------------------------------------------------
+
+LAYOUT
+
+Accordion elegante.
+
+Animações suaves.
+
+--------------------------------------------------
+
+PERGUNTAS
+
+Como funciona o orçamento?
+
+Vocês atendem toda a região?
+
+Posso personalizar o cardápio?
+
+Existe quantidade mínima de convidados?
+
+Vocês fazem decoração?
+
+É possível visitar o espaço?
+
+Como funciona o pagamento?
+
+Com quanto tempo devo reservar?
+
+--------------------------------------------------
+
+BUSCA
+
+Adicionar campo de pesquisa.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Completa.
+
+--------------------------------------------------
+
+RESULTADO
+
+Redução das dúvidas.
+
+Maior conversão.

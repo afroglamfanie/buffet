@@ -1,0 +1,101 @@
+# DOCUMENTO 06
+
+VÍDEO INSTITUCIONAL
+
+--------------------------------------------------
+
+OBJETIVO
+
+Criar uma apresentação emocional.
+
+O vídeo deverá transmitir confiança.
+
+Mostrar estrutura.
+
+Equipe.
+
+Eventos.
+
+Clientes.
+
+Preparação.
+
+Detalhes.
+
+Não deve parecer propaganda.
+
+Deve contar uma história.
+
+--------------------------------------------------
+
+LAYOUT
+
+Bloco elegante.
+
+Fundo claro.
+
+Muito espaço.
+
+Grande destaque.
+
+--------------------------------------------------
+
+PLAYER
+
+Thumbnail personalizada.
+
+Botão Play grande.
+
+Ao clicar
+
+Abrir Modal.
+
+Não reproduzir automaticamente.
+
+--------------------------------------------------
+
+CONTEÚDO
+
+O vídeo será narrado.
+
+Mostrar
+
+Preparação.
+
+Montagem.
+
+Recepção.
+
+Doces.
+
+Buffet.
+
+Equipe.
+
+Momentos felizes.
+
+Finalização.
+
+--------------------------------------------------
+
+LEGENDAS
+
+Preparado para legendas.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Totalmente adaptável.
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Lazy Loading.
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante deverá sentir confiança antes mesmo de entrar em contato.

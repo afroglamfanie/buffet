@@ -1,0 +1,331 @@
+# DOCUMENTO 04
+
+ASSISTENTE "MONTE SEU EVENTO"
+
+--------------------------------------------------
+
+OBJETIVO
+
+Criar uma experiência premium que substitua um formulário tradicional.
+
+O visitante deverá sentir que está organizando seu evento junto com a empresa.
+
+Não deve parecer um formulário.
+
+Deve parecer um assistente inteligente.
+
+--------------------------------------------------
+
+ESTILO
+
+Inspirado na experiência de configuração de produtos da Apple.
+
+Interface limpa.
+
+Muito espaço em branco.
+
+Grandes imagens.
+
+Pouco texto.
+
+Animações suaves.
+
+--------------------------------------------------
+
+INÍCIO
+
+Ao clicar em
+
+"Solicitar Orçamento"
+
+abrir um Modal Fullscreen.
+
+Nunca redirecionar para outra página.
+
+--------------------------------------------------
+
+BARRA SUPERIOR
+
+Logo da empresa.
+
+Título:
+
+Monte seu Evento
+
+Botão fechar.
+
+Barra de progresso.
+
+Exemplo
+
+Passo 1 de 8
+
+█████░░░░░
+
+--------------------------------------------------
+
+AUTOSAVE
+
+Salvar automaticamente tudo no navegador.
+
+Caso o usuário feche a página.
+
+Ao voltar.
+
+Continuar exatamente do ponto anterior.
+
+--------------------------------------------------
+
+PASSO 1
+
+Qual será seu evento?
+
+Cards grandes.
+
+Cada card com foto.
+
+Casamento
+
+Infantil
+
+15 anos
+
+Corporativo
+
+Chá Revelação
+
+Chá de Bebê
+
+Formatura
+
+Aniversário
+
+Outro
+
+Ao clicar
+
+animar.
+
+--------------------------------------------------
+
+PASSO 2
+
+Quantidade aproximada de convidados
+
+Slider elegante.
+
+Mostrar número grande.
+
+Exemplo
+
+120 convidados
+
+--------------------------------------------------
+
+PASSO 3
+
+Escolha os serviços
+
+Checkbox premium.
+
+Buffet
+
+Decoração
+
+Bolo
+
+Doces
+
+Salgados
+
+Garçons
+
+Bebidas
+
+DJ
+
+Fotografia
+
+Espaço
+
+Outro
+
+Cada item pode conter uma pequena imagem ilustrativa.
+
+--------------------------------------------------
+
+PASSO 4
+
+Data
+
+Campo opcional.
+
+Calendário bonito.
+
+--------------------------------------------------
+
+PASSO 5
+
+Cidade
+
+Campo inteligente.
+
+Autocomplete.
+
+--------------------------------------------------
+
+PASSO 6
+
+Informações adicionais
+
+Textarea.
+
+Placeholder elegante.
+
+--------------------------------------------------
+
+PASSO 7
+
+Resumo
+
+Mostrar tudo.
+
+Evento
+
+Convidados
+
+Serviços
+
+Cidade
+
+Data
+
+Observações
+
+Botão
+
+Editar
+
+para cada seção.
+
+--------------------------------------------------
+
+PASSO 8
+
+Enviar
+
+Gerar automaticamente uma mensagem para WhatsApp.
+
+Exemplo
+
+Olá.
+
+Gostaria de solicitar um orçamento.
+
+Evento:
+
+Casamento
+
+Convidados:
+
+120
+
+Serviços:
+
+✔ Buffet
+
+✔ Decoração
+
+✔ Doces
+
+✔ Garçons
+
+Cidade:
+
+Sorocaba
+
+Data:
+
+10/08/2027
+
+Observações:
+
+Gostaria de decoração clássica.
+
+Aguardo contato.
+
+--------------------------------------------------
+
+IMPORTANTE
+
+Não mostrar preços.
+
+Não calcular valores.
+
+Não gerar orçamento automático.
+
+Apenas facilitar o atendimento.
+
+--------------------------------------------------
+
+BOTÃO SECUNDÁRIO
+
+Conversar diretamente no WhatsApp
+
+Disponível em todas as etapas.
+
+O usuário nunca ficará preso ao assistente.
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Todas utilizando Framer Motion.
+
+Fade.
+
+Slide.
+
+Scale.
+
+Blur.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Android
+
+iPhone
+
+--------------------------------------------------
+
+ACESSIBILIDADE
+
+Todos os campos navegáveis pelo teclado.
+
+ARIA.
+
+Contraste adequado.
+
+--------------------------------------------------
+
+RESULTADO ESPERADO
+
+Ao terminar.
+
+O visitante deve sentir que praticamente já realizou o briefing.
+
+O atendente do buffet receberá uma mensagem extremamente organizada.
+
+Reduzindo tempo de atendimento.
+
+Melhorando a conversão.
+
+Transmitindo profissionalismo.

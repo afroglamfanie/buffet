@@ -1,0 +1,181 @@
+# DOCUMENTO 05
+
+GALERIA PREMIUM
+
+--------------------------------------------------
+
+OBJETIVO
+
+A galeria deverá transmitir a qualidade dos eventos realizados.
+
+O visitante não deverá apenas visualizar fotos.
+
+Ele deverá imaginar seu próprio evento acontecendo naquele ambiente.
+
+Cada imagem deverá despertar confiança, sofisticação e desejo.
+
+--------------------------------------------------
+
+ESTRUTURA
+
+Criar uma galeria premium inspirada na Apple.
+
+Nada de grade simples.
+
+Utilizar imagens grandes.
+
+Composições assimétricas.
+
+Espaçamentos generosos.
+
+Muito respiro visual.
+
+--------------------------------------------------
+
+FILTROS
+
+Adicionar filtros animados.
+
+Todos
+
+Casamentos
+
+Aniversários
+
+15 Anos
+
+Corporativos
+
+Infantil
+
+Chá Revelação
+
+Chá de Bebê
+
+Formaturas
+
+--------------------------------------------------
+
+ANIMAÇÕES
+
+Ao carregar
+
+Fade
+
+Scale
+
+Blur
+
+Ao passar o mouse
+
+Zoom suave
+
+Overlay escuro elegante
+
+Título aparece
+
+Categoria aparece
+
+Pequeno brilho dourado
+
+--------------------------------------------------
+
+LIGHTBOX
+
+Ao clicar
+
+Abrir imagem em tela cheia.
+
+Fundo escuro.
+
+Botões
+
+Anterior
+
+Próxima
+
+Fechar
+
+Navegação pelo teclado.
+
+Swipe no mobile.
+
+--------------------------------------------------
+
+INFORMAÇÕES
+
+Cada imagem poderá conter
+
+Tipo do evento
+
+Quantidade aproximada de convidados
+
+Ano
+
+Cidade
+
+Opcional
+
+--------------------------------------------------
+
+VÍDEOS
+
+A galeria também deverá aceitar vídeos.
+
+Mostrar ícone Play.
+
+Ao clicar
+
+Abrir modal elegante.
+
+--------------------------------------------------
+
+LAZY LOADING
+
+Todas as imagens.
+
+--------------------------------------------------
+
+RESPONSIVIDADE
+
+Desktop
+
+Notebook
+
+Tablet
+
+Android
+
+iPhone
+
+--------------------------------------------------
+
+SEO
+
+Todas as imagens deverão possuir ALT.
+
+Nome correto.
+
+Compressão.
+
+WebP.
+
+--------------------------------------------------
+
+PERFORMANCE
+
+Carregar imagens conforme o scroll.
+
+Nunca carregar toda a galeria de uma vez.
+
+--------------------------------------------------
+
+RESULTADO
+
+O visitante deverá permanecer explorando a galeria.
+
+Quanto maior o tempo de permanência.
+
+Maior a confiança.
+
+Maior a chance de solicitar orçamento.
