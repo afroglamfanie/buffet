@@ -42,8 +42,7 @@ export function WizardModal() {
 Poderiam me ajudar?`;
 
     const encoded = encodeURIComponent(text);
-    // Replace with real number
-    window.open(`https://wa.me/5515999999999?text=${encoded}`, "_blank");
+    window.open(`https://wa.me/5511980201728?text=${encoded}`, "_blank");
     handleClose();
   };
 

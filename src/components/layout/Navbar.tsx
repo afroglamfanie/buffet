@@ -22,6 +22,7 @@ export function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [activeItem, setActiveItem] = useState("Início");
   const openWizard = useWizardStore(state => state.openWizard);
+  const whatsappUrl = "https://wa.me/5511980201728";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -94,7 +95,7 @@ export function Navbar() {
 
         {/* Desktop Actions */}
         <div className="hidden lg:flex items-center gap-3">
-          <Button variant="whatsapp" size="icon" aria-label="Falar no WhatsApp">
+          <Button variant="whatsapp" size="icon" aria-label="Falar no WhatsApp" onClick={() => window.open(whatsappUrl, "_blank") }>
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"
@@ -186,7 +187,7 @@ export function Navbar() {
                 >
                   Solicitar Orçamento
                 </Button>
-                <Button variant="whatsapp" className="w-full flex items-center justify-center gap-2">
+                <Button variant="whatsapp" className="w-full flex items-center justify-center gap-2" onClick={() => window.open(whatsappUrl, "_blank") }>
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     width="20"

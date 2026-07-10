@@ -87,6 +87,8 @@ export function Hero() {
     visible: { opacity: 1, y: 0, transition: { duration: 0.8, ease: [0.16, 1, 0.3, 1] as const } },
   };
 
+  const whatsappUrl = "https://wa.me/5511980201728";
+
   return (
     <section className="relative w-full h-[100svh] flex flex-col items-center justify-center overflow-hidden bg-[var(--background)] text-white mt-[-80px]">
       {/* Canvas Background Component */}
@@ -127,7 +129,7 @@ export function Hero() {
           <Button onClick={openWizard} size="lg" className="w-full sm:w-auto text-base">
             Solicitar Orçamento
           </Button>
-          <Button variant="whatsapp" size="lg" className="w-full sm:w-auto text-base">
+          <Button variant="whatsapp" size="lg" className="w-full sm:w-auto text-base" onClick={() => window.open(whatsappUrl, "_blank") }>
             <MessageCircle className="mr-2" size={20} />
             Falar no WhatsApp
           </Button>

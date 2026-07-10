@@ -18,6 +18,8 @@ const getQuickLinkHref = (item: string) => {
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
+  const whatsappUrl = "https://wa.me/5511980201728";
+
   return (
     <footer className="bg-[#07030f] text-[var(--muted)] pt-16 pb-8 border-t border-[var(--border)]">
       <div className="container mx-auto px-4 md:px-6">
@@ -69,9 +71,9 @@ export function Footer() {
                 <span>Segunda a Sexta: 09h às 18h<br />Sábado: 09h às 14h</span>
               </li>
               <li className="flex items-center gap-3 mt-2">
-                <Button variant="whatsapp" className="w-full text-xs">
+                <Button variant="whatsapp" className="w-full text-xs" onClick={() => window.open(whatsappUrl, "_blank") }>
                   <Phone size={14} className="mr-2" />
-                  (15) 99999-9999
+                  +55 11 98020-1728
                 </Button>
               </li>
             </ul>
